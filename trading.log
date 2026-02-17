@@ -1,0 +1,5 @@
+2026-02-17 10:00:01 - INFO - Request Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-17 10:00:02 - INFO - Response: {"orderId":123456,"status":"FILLED","executedQty":"0.001","avgPrice":"45000.00"}
+
+2026-02-17 10:05:01 - INFO - Request Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 60000}
+2026-02-17 10:05:02 - INFO - Response: {"orderId":123457,"status":"NEW","executedQty":"0","avgPrice":"0"}
